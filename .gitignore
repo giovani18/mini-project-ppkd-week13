@@ -1,0 +1,10 @@
+# Compiled files
+*.exe
+*.o
+*.out
+
+# Temporary files
+*.tmp
+
+# VS Code
+.vscode/
